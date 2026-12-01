@@ -12,7 +12,7 @@
     "metadataSource": "starhermit.txt",
     "createdAt": "2026-09-01T07:01:04.265524+00:00",
     "coverArtSource": "manifest",
-    "coverArtUpdatedAt": "2026-11-28T15:44:36.311708+00:00",
+    "coverArtUpdatedAt": "2026-12-01T20:16:38.700932+00:00",
     "submittedByUserId": "2712e04e-461b-4d23-81ae-e40b429128a8",
     "submittedByUsername": "starhermit",
     "hosting": {
@@ -22,9 +22,9 @@
       "pinnedCommitSha": null,
       "deployedCommitSha": null,
       "deployError": null,
-      "deployedAt": "2026-11-28T15:44:36.299068+00:00",
+      "deployedAt": "2026-12-01T20:16:38.688417+00:00",
       "externalLaunchUrl": null,
-      "engineVersion": "1.53.0",
+      "engineVersion": "1.55.0",
       "deployWarning": null
     },
     "description": "Slide numbered blocks across a grid and merge equal values to build ever-larger tiles.",
@@ -36,19 +36,19 @@
     "links": [],
     "isDisabled": false
   },
-  "publishedAt": "2026-11-28T15:44:36.640Z",
-  "sourceCommit": "b2b875f369ace93d4c8206063e819cc7f292bdf0",
-  "bytesReceived": 2707709,
-  "archiveSha256": "9520f13f03686cc46f095ba9b72b65598642a93d88585516710a75f171c16c18",
+  "publishedAt": "2026-12-01T20:16:38.892Z",
+  "sourceCommit": "d0f477d63704a26f3b9621d97c5f5008cbb59d48",
+  "bytesReceived": 2707613,
+  "archiveSha256": "89c983105b9698a605f6d379ef8999ce2de89720afbed850ecd81b93bd659f40",
   "indexSha256": "65f6c68286facede54a0a0482a04e503727ad55f154ce04ac39082b7508fe108",
   "result": {
     "clientPublished": true,
     "serverImageLoaded": false,
     "imageDigest": null,
-    "bytesReceived": 2707709,
+    "bytesReceived": 2707613,
     "mode": "replace",
     "filesRemoved": 0,
-    "engineVersion": "1.53.0",
+    "engineVersion": "1.55.0",
     "deployWarning": null
   },
   "liveVerification": {
